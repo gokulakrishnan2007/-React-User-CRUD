@@ -1,16 +1,50 @@
-# React + Vite
+# User Management CRUD
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a User Management application built using React, Axios, and MockAPI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add new users
+- Display user details
+- Edit existing user details
+- Delete users
+- Store user data using MockAPI
+- Responsive user interface
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React JS
+- JavaScript
+- Axios
+- CSS
+- MockAPI
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository.
+2. Open the project in VS Code.
+3. Install dependencies.
+
+```bash
+npm install
+```
+
+4. Install Axios.
+
+```bash
+npm install axios
+```
+
+5. Start the development server.
+
+```bash
+npm run dev
+```
+
+## Project Description
+
+This application helps users manage personal details such as name, age, email, and mobile number. It performs CRUD operations using Axios and MockAPI.
+
+## Author
+
+Gokula Krishnan K
